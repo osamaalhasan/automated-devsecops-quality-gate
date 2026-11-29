@@ -1,0 +1,13 @@
+{
+  "name": "automated-devsecops-quality-gate",
+  "version": "1.0.0",
+  "description": "Automated DevSecOps & E2E Quality Gate - a CI/CD pipeline combining security scanning and Cypress end-to-end tests against OWASP Juice Shop.",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^16.4.0",
+    "typescript": "^5.4.0"
+  }
+}
